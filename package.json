@@ -1,0 +1,9 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node araclar/sunucu.mjs",
+    "test": "node --test",
+    "surum": "node araclar/surum.mjs"
+  }
+}

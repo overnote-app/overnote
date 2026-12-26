@@ -1,0 +1,9 @@
+# Kişisel dosyalar depoya girmez
+eski-uygulama.html
+antrenman-yedek-*.json
+.claude/
+node_modules/
+
+# Yalnızca bu bilgisayarda duran çalışma notları
+TARIF.md
+tasarim/
